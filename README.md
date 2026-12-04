@@ -1,6 +1,6 @@
 # The FIZZY License
 
-**Fuck It. Zero restrictions. Zero warranties. Make it Yours.**
+**Fuck It, Zero restrictions, Zero warranties, make it Yours.**
 
 [![License: FIZZY 1.0](https://img.shields.io/badge/license-FIZZY%201.0-8254b5)](LICENSE)
 
